@@ -4,7 +4,7 @@ A digital wedding invitation web application celebrating the union of Ansheda an
 
 ## Wedding Details
 - **Date:** Saturday, 12th December 2026
-- **Time:** 11:00 AM to 3:00 PM
+- **Time:** 10:30
 - **Venue:** Greenland Auditorium, Chemmad
 
 ## Features

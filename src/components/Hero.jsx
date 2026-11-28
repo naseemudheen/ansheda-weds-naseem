@@ -191,9 +191,9 @@ const Hero = () => {
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         href={`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
-          'Ansheda weds Naseemudheen - Wedding Reception'
-        )}&dates=20261212T053000Z/20261212T093000Z&details=${encodeURIComponent(
-          'With joyous hearts, we invite you to celebrate the wedding reception of Ansheda & Naseemudheen on Saturday, December 12th, 2026 at Greenland Auditorium, Chemmad.\n\nLocation: https://www.google.com/maps/search/?api=1&query=Greenland+Auditorium+Chemmad'
+          'Ansheda weds Naseemudheen - Nikkah Ceremony'
+        )}&dates=20261212T050000Z/20261212T093000Z&details=${encodeURIComponent(
+          'With joyous hearts, we invite you to celebrate the nikkah ceremony of Ansheda & Naseemudheen on Saturday, December 12th, 2026 at Greenland Auditorium, Chemmad.\n\nLocation: https://www.google.com/maps/search/?api=1&query=Greenland+Auditorium+Chemmad'
         )}&location=${encodeURIComponent('Greenland Auditorium, Chemmad')}`}
         target="_blank"
         rel="noopener noreferrer"

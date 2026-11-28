@@ -101,9 +101,9 @@ const Events = () => {
         <div className="flex justify-center">
           <div className="w-full">
             <EventCard 
-              title="Wedding Reception"
+              title="Nikkah Ceremony"
               date="Saturday, 12th December 2026"
-              time="11:00 AM to 3:00 PM"
+              time="10:30"
               venue="Greenland Auditorium"
               address="Chemmad"
               mapLink="https://www.google.com/maps/search/?api=1&query=Greenland+Auditorium+Chemmad"
